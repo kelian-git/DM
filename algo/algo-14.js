@@ -1,4 +1,4 @@
-function plusPetitMot(tabMots) {
+export function plusPetitMot(tabMots) {
   if (tabMots.length === 0) {
     return "";
   }

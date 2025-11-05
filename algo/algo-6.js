@@ -1,5 +1,7 @@
-function tableDe5() {
-  for (let i = 1; i <= 10; i++) {
-    console.log("5 x " + i + " = " + (5 * i));
+export function tableDe5(nb, max=10) {
+  const results = [];
+  for (let i = 1; i <= max; i++) {
+    results.push(`${nb}*${i}=${nb * i}`);
   }
+  return results;
 }

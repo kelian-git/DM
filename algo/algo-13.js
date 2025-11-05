@@ -1,4 +1,4 @@
-function splitPar50() {
+export function splitPar50() {
   const source = [];
   const inferieur50 = [];
   const superieurOuEgal50 = [];
@@ -11,5 +11,5 @@ function splitPar50() {
       superieurOuEgal50.push(n);
     }
   }
-  return { source, inferieur50, superieurOuEgal50 };
+  return [inferieur50, superieurOuEgal50];
 }

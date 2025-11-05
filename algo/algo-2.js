@@ -1,4 +1,4 @@
-function moyenne(notes) {
+export function moyenne(notes) {
   if (notes.length === 0) {
     return 0;
   }

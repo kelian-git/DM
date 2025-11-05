@@ -1,4 +1,4 @@
-function getAgeCategory(age) {
+export function getAgeCategory(age) {
   if (age <= 10) {
     return "Enfant";
   } else if (age >= 11 && age <= 17) {

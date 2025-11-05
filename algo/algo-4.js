@@ -1,4 +1,4 @@
-function momentDeLaJournee(heure) {
+export function momentDeLaJournee(heure) {
   if (heure >= 6 && heure < 12) {
     return "Matin";
   } else if (heure >= 12 && heure < 18) {

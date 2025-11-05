@@ -1,4 +1,4 @@
-function genererCodesPostaux(departement) {
+export function genererCodesPostaux(departement) {
   const resultat = [];
   let numero = 0;
   while (numero <= 999) {
